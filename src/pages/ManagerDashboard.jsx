@@ -1,5 +1,4 @@
 import {useState,useEffect} from "react";
-import Header from "../components/Header";
 import LeaveTable from "../components/LeaveTable";
 
 export default function ManagerDashboard(){
@@ -27,11 +26,7 @@ localStorage.setItem("leave", JSON.stringify(sampleLeaves));
 
 return(
 
-<div>
-
-<Header/>
-
-<div className="p-10 bg-blue-50 min-h-screen border-t-4 border-blue-600">
+<div className="p-10 bg-blue-50 min-h-screen">
 
 <h2 className="text-3xl font-bold mb-6 text-blue-800">
 
@@ -40,8 +35,6 @@ Manager Leave Requests
 </h2>
 
 <LeaveTable leaves={leaves}/>
-
-</div>
 
 </div>
 
